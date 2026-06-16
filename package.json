@@ -1,0 +1,11 @@
+{
+  "name": "portifolio-daniel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio pessoal de Daniel, com foco em PCP, laticinios e Sistemas para Internet.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}
